@@ -1,0 +1,17 @@
+{
+  "name": "chat",
+  "version": "1.0.0",
+  "description": "Exemplo simples de integração com a **OpenAI Responses API** em Node.js para conversar com uma base de conhecimento armazenada em `base.txt`.",
+  "main": "openai-chat-base-seguro.js",
+  "scripts": {
+    "test": "node --test",
+    "start": "node --env-file-if-exists=.env openai-chat-base-seguro.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "openai": "7.1.0"
+  }
+}
